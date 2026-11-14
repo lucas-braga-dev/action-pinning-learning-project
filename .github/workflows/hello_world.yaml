@@ -1,0 +1,17 @@
+name: Hello World & Action Pinning
+
+on:
+  push: [ main ]
+  
+jobs:
+  hello-world:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar projeto do repositório
+        uses: actions/checkout@v4
+
+      - name: Compilar e rodar o código java
+        run: |
+          javac HelloWorld.java
+          java HelloWorld
