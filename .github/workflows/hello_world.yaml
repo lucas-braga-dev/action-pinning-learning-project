@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Usar código externo
-        uses: lucas-braga-dev/reusable-workflows/actions/menssagem-sucesso@main
+        uses: lucas-braga-dev/reusable-workflows/actions/mensagem-sucesso@main
 
       - name: Compilar e rodar o código java
         run: |
