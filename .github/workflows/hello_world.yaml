@@ -12,6 +12,9 @@ jobs:
       - name: Baixar projeto do repositório
         uses: actions/checkout@v4
 
+      - name: Usar outro código externo
+        uses: lucas-braga-dev/reusable-workflows/.github/workflows/hello-reusable.yml@main
+
       - name: Compilar e rodar o código java
         run: |
           javac HelloWorld.java
